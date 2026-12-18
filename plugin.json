@@ -1,0 +1,17 @@
+{
+  "name": "dvo-dns-tls-letsencrypt-automation",
+  "displayName": "Automated DNS Records, Let's Encrypt TLS, and Cert Renewal (Tự động hóa bản ghi DNS, chứng chỉ TLS Let's Encrypt và gia hạn)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/dvo-dns-tls-letsencrypt-automation",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Automated DNS Records, Let's Encrypt TLS, and Cert Renewal | Tự động hóa bản ghi DNS, chứng chỉ TLS Let's Encrypt và gia hạn - Tự động hóa quản lý bản ghi DNS cùng cấp phát và gia hạn",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply dvo-dns-tls-letsencrypt-automation (Tự động hóa bản ghi DNS, chứng chỉ TLS Let's Encrypt và gia hạn) to my current task",
+    "Validate inputs and checklist for dvo-dns-tls-letsencrypt-automation"
+  ]
+}
